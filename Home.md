@@ -1,6 +1,6 @@
 Welcome to the C-STL wiki!
 
-decl_array : 컴파일타임 정적 배열. 구현 완료  
+[[decl_array]] : 컴파일타임 정적 배열. 구현 완료  
 decl_darray : 런타임 고정배열. 미구현  
 decl_vector : 런타임 가변배열. 구현중  
 decl_list : 연결리스트. 미구현  
