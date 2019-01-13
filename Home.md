@@ -2,7 +2,7 @@ Welcome to the C-STL wiki!
   
 headers  
 [[array.h]]  
-[[darrat.h]]  
+[[darray.h]]  
 [[vector.h]]  
 [[list.h]]  
 [[treeset.h]]  
