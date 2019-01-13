@@ -1,2 +1,2 @@
-macro function
+macro function  
 [[decl_array]]
