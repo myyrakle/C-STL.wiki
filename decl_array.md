@@ -1,6 +1,8 @@
 in "array.h"  
 ```
 //Array Reference
+decl_array(declname,type,length)   
+     
 struct declname##_iterator
 {
     type* ptr;
@@ -9,7 +11,8 @@ struct declname##_iterator
     type get(const declname##_iterator*);
     type* get_ptr(declname##_iterator*);
     int equals(const declname##_iterator*, const declname##_iterator*);
-};
+};   
+   
 struct declname
 {
     type data[length];
@@ -35,5 +38,7 @@ struct declname
     int bcontains_by(const declname*, const type*, int(*)(const type*, const type*));
     void for_each(const declname*, void(*)(const type));
     void for_each_ptr(declname*, void(*)(type*));
-};
+};   
+   
+declname make_##declname(void);
 ```
