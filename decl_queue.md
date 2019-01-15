@@ -2,15 +2,16 @@ in "queue.h"
 ```
 decl_queue(declname,type);
 
-struct declname{ 	declname##_node *head, *tail; 
+struct declname{ 	
+        declname##_node *head, *tail; 
 	size_t dcnt; 
 	
-	void (*push)(declname*,type); 
-	void (*pop)(declname*); 
-	size_t (*size)(declname*); 
-	bool (*empty)(declname*); 
-	type (*front)(declname*); 
-	void (*clear)(declname*); 
+	void push(declname*,type); 
+	void pop(declname*); 
+	size_t size(declname*); 
+	bool empty(declname*); 
+	type front(declname*); 
+	void clear(declname*); 
 }; 
 
 declname make_##declname(void); 
