@@ -15,6 +15,7 @@ struct declname;
 | :--- | :--- |  
 | [get_length](array_get_length)  | return length of array |  
 | [sort](array_sort)  | sort array |  
+| 흠... |
 | [sort_by](array_sort_by)  | sort array by compare function |  
 | [clone](array_clone)   | return self after deep copy |  
 | [begin](array_begin)   | return iterator to the beginning |  
