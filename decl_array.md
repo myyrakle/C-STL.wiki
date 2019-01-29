@@ -7,9 +7,12 @@ Defined in header "[[array.h]]"
 declname: array typename to be specified  
 type: element type of array  
 length: length of array  
-
+  
+***
 ## Types
 declname  
 declname_iterator  
+***  
   
+***
 ## Functions
