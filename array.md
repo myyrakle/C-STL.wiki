@@ -40,6 +40,7 @@ struct declname;
 | | **Sorting Operation** |  
 | [sort](array_sort)  | sort array |  
 | [sort_by](array_sort_by)  | sort array by compare function |  
+| | **Range** |  
 | [for_each](array_for_each)   | call a specific function while iterate all the elements  |  
 | [for_each_ptr](array_for_each_ptr)   | call a specific function while iterate all the elements by the pointer |  
 *** 
