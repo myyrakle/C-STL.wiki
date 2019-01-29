@@ -1,6 +1,6 @@
 Welcome to the C-STL wiki!
   
-### headers  
+### Headers  
 - [[array.h]]  
 - [[darray.h]]  
 - [[vector.h]]  
