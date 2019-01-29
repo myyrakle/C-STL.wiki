@@ -23,7 +23,8 @@ Constants. O(1)
 ***  
 
 ### Notes  
-...  
+This function operates independently of the value of self. This is because the length value is already fixed at the time of macro extension.
+The self parameter just exists for consistency.
   
 ***  
   
