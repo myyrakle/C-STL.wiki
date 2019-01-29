@@ -1,6 +1,8 @@
 Defined in header "[[array.h]]"
   
-\#define decl_array(declname, type, length)
+```
+\#define decl_array(declname, type, length)  
+```
   
 declname: typename to be specified  
 type: element type of array  
