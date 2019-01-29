@@ -30,3 +30,8 @@ The self parameter just exists for consistency.
   
 ### Example  
 ...
+  
+***  
+  
+### See also  
+...
