@@ -18,6 +18,9 @@ Defined in header "[[array.h]]"
   
 ## Functions  
 - [declname_get_length](array_get_length)  
+- [declname_get](array_get)  
+- [declname_get_ptr](array_get_ptr)  
+- [declname_get_cptr](array_get_cptr)  
 - [declname_sort](array_sort)  
 - [declname_sort_by](array_sort_by)  
 - [declname_clone](array_clone)  
