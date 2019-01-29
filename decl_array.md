@@ -10,7 +10,7 @@ length: length of array
   
 ***
 ## Types
-[declname](array)  
+{{[declname](array)}}  
 [declname_iterator](array_iterator)  
 ***  
   
