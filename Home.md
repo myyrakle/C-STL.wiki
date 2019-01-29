@@ -1,4 +1,6 @@
-Welcome to the C-STL wiki!
+Welcome to the C-STL wiki!  
+  
+The format of this Wiki imitated the [CppReference](https://en.cppreference.com/w/)  
   
 ### Headers  
 - [[array.h]]  
