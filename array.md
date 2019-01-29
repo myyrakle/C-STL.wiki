@@ -14,10 +14,11 @@ struct declname;
 | Method names | Description |  
 | :--- | :--- |  
 | [get_length](array_get_length)  | return length of array |  
+| **Sort** | |  
 | [sort](array_sort)  | sort array |  
-| 흠... |
 | [sort_by](array_sort_by)  | sort array by compare function |  
 | [clone](array_clone)   | return self after deep copy |  
+| **Iterators** | |  
 | [begin](array_begin)   | return iterator to the beginning |  
 | [end](array_end)   | return iterator pointing to the end |  
 | [fill](array_fill)   | fill array with a specific value |  
