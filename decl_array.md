@@ -10,8 +10,8 @@ length: length of array
   
 ***
 ## Types
-[[declname]](array)  
-[[declname_iterator:array_iterator]]  
+[declname](array)  
+[declname_iterator](array_iterator)  
 ***  
   
 ***
