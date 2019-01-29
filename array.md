@@ -5,6 +5,8 @@ struct declname;
 
 
 ***
+
+
 ## Member Variables  
 - type data[length]
 
