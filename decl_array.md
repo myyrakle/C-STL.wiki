@@ -1,4 +1,10 @@
-in "array.h"  
+Defined in header "array.h[[array.h]]"
+  
+\#define decl_array(declname, type, length)
+  
+declname: typename to be specified  
+type: element type of array  
+length: length of array  
 ```
 //Array Reference
 decl_array(declname,type,length)   
