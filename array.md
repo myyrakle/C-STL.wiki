@@ -15,6 +15,10 @@ struct declname;
 | :--- | :--- |  
 | | **Capacity** |  
 | [get_length](array_get_length)  | return length of array |  
+| | **Element Access** |  
+| [get](array_get) | return element corresponding to the index |  
+| [get_ptr](array_get_ptr) | return pointer of element corresponding to the index |  
+| [get_cptr](array_get_cptr) | return const pointer of element corresponding to the index |  
 | | **Non-modifying Operation** |  
 | [clone](array_clone)   | return self after deep copy |  
 | | **Iterators** |  
