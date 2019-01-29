@@ -1,2 +1,3 @@
-macro function  
+# Macro Functions
+  
 [[decl_array]]
