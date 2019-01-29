@@ -8,13 +8,14 @@ Defined in header "[[array.h]]"
 **type**: element type of array  
 **length**: length of array  
   
-***
+***  
+  
 ## Types
 - [declname](array)  
 - [declname_iterator](array_iterator)  
+  
 ***  
   
-***
 ## Functions  
 - [declname_get_length](array_get_length)  
 - [declname_sort](array_sort)  
