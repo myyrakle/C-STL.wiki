@@ -10,6 +10,8 @@ struct declname;
   
 ***
 ## Similar Method(Member Function Pointer Variable)  
+| 함수명 | 기능 |  
+| :--- | :--- | :--- |
 | [get_length](array_get_length)  | 흠... |  
 | [sort](array_sort)  | 흠... |
 - [sort_by](array_sort_by)  
