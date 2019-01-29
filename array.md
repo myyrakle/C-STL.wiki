@@ -1,4 +1,5 @@
 ```
+#define decl_array(declname, type, length)
 struct declname;
 ``` 
   
