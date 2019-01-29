@@ -1,4 +1,4 @@
-`struct declname`
+```struct declname;``` 
   
 ***
 ## Member Variables  
