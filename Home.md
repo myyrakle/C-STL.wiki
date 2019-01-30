@@ -1,11 +1,12 @@
-Welcome to the C-STL wiki!  
+C-STL 위키에 오신 것을 환영합니다!  
   
 ***
   
-The format of this Wiki imitated the [CppReference](https://en.cppreference.com/w/)  
+이 위키는 [CppReference](https://en.cppreference.com/w/)의 형식을 모방해서 작성되었습니다.  
+    
 ***  
   
-### Headers  
+### 헤더 파일  
 - [[array.h]]  
 - [[darray.h]]  
 - [[vector.h]]  
