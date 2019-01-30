@@ -16,7 +16,9 @@
   
 ***  
   
-## 함수  
+## 함수
+- [make_declname](make_array)  
+- [make_declname_iterator](make_array_iterator)  
 - [declname_get_length](array_get_length)  
 - [declname_get](array_get)  
 - [declname_get_ptr](array_get_ptr)  
