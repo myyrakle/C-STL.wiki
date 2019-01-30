@@ -1,4 +1,4 @@
-Defined in header "[[array.h]]"
+Defined in header "[array.h](array.h(English))"
   
 ```
 #define decl_array(declname, type, length)  
