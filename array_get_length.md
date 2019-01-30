@@ -1,3 +1,5 @@
+[decl_array]를 통해 구체화되는 구조체입니다.  
+  
 ```
 #define decl_array(declname, type, length)
 size_t declname_get_length(const declname* self)
