@@ -1,6 +1,6 @@
 ```
 #define decl_array(declname, type, length)
-size_t declname_get(const declname* self, size_t index)
+type declname_get(const declname* self, size_t index)
 ```
   
 인덱스에 해당하는 요소를 반환합니다.  
