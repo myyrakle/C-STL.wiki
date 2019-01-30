@@ -1,22 +1,22 @@
-Defined in header "[[array.h]]"
+"[[array.h]]"에 정의되어있습니다.
   
 ```
 #define decl_array(declname, type, length)  
 ```
   
-**declname**: array typename to be specified  
-**type**: element type of array  
-**length**: length of array  
+**declname**: 실제로 구체화될 타입의 이름  
+**type**: 배열의 요소 타입 명시  
+**length**: 배열의 길이 명시  
   
 ***  
   
-## Types
+## 타입
 - [declname](array)  
 - [declname_iterator](array_iterator)  
   
 ***  
   
-## Functions  
+## 함수  
 - [declname_get_length](array_get_length)  
 - [declname_get](array_get)  
 - [declname_get_ptr](array_get_ptr)  
