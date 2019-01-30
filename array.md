@@ -13,11 +13,11 @@ struct declname;
 ***  
   
 ## 유사 메소드(멤버 함수포인터 변수)  
-| Method names | Description |  
+| 메소드 명 | 설명 |  
 | :--- | :--- |  
-| | **Capacity** |  
+| | **용량** |  
 | [get_length](array_get_length)    | 배열의 길이 반환 |  
-| | **Element Access** |  
+| | **요소 접근** |  
 | [get](array_get) | 인덱스에 해당하는 요소 반환 |  
 | [get_ptr](array_get_ptr) | 인덱스에 해당하는 요소를 포인터로 반환 |  
 | [get_cptr](array_get_cptr) | 인덱스에 해당하는 요소를 상수 포인터로 반환 |  
