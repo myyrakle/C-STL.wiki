@@ -1,4 +1,4 @@
 # Standard Macro Library "array.h"
 
-## Macro Functions  
+## 매크로 함수  
 - [[decl_array]]
