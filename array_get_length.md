@@ -1,4 +1,4 @@
-[decl_array]를 통해 구체화되는 함수입니다.  
+[[decl_array]]를 통해 구체화되는 함수입니다.  
   
 ```
 #define decl_array(declname, type, length)
