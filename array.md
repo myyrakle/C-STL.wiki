@@ -1,3 +1,5 @@
+[decl_array]를 통해 구체화되는 구조체입니다.  
+  
 ```
 #define decl_array(declname, type, length)
 struct declname;
@@ -5,12 +7,12 @@ struct declname;
   
 ***  
   
-## Member Variables  
+## 멤버 변수  
 - type data[length]  
   
 ***  
   
-## Similar Method(Member Function Pointer Variable)  
+## 유사 메소드(멤버 함수포인터 변수)  
 | Method names | Description |  
 | :--- | :--- |  
 | | **Capacity** |  
