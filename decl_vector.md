@@ -10,11 +10,11 @@
 ***  
   
 ## 타입
-- [declname](array)  
-- [declname_iterator](array_iterator)  
+- [declname](vector)  
+- [declname_iterator](vector_iterator)  
   
 ***  
   
 ## 함수
-- [new_declname](make_vector)  
+- [new_declname](new_vector)  
 ...
